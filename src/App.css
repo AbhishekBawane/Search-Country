@@ -1,38 +1,58 @@
-.App {
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9fafb;
+  margin: 0;
+  padding: 0;
+}
+
+.loading {
   text-align: center;
+  margin-top: 50px;
+  color: #333;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 16px;
+  padding: 20px;
+  justify-items: center;
+ 
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+.search{
+  width: 100%;
+  padding: 20px;
+  border-bottom: 5px solid rgb(144, 143, 143);
   align-items: center;
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+}
+.search input{
+  width: 700px;
+  font-size: 20px;
+}
+.countryCard {
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.2s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.countryCard:hover {
+  transform: scale(1.05);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.flag {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.country-name {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #020202;
 }
